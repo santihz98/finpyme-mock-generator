@@ -1,0 +1,80 @@
+{
+  "empresa": {
+    "nombre": "Sabores de la Abuela S.A.S.",
+    "nit": "901.234.567-1",
+    "ciudad": "Bogotá",
+    "sector": "restaurantes_colombia"
+  },
+  "año_base": 2025,
+  "nota": "Muestra de 3 meses — incluye un mes de anomalía (febrero, ingreso_bajo -39 %) y la recuperación posterior.",
+  "meses": [
+    {
+      "periodo": "2025-01",
+      "ingresos": {
+        "categorias": [
+          { "nombre": "Ventas en restaurante", "valor": 21852331.72 },
+          { "nombre": "Domicilios",            "valor": 10257519.14 },
+          { "nombre": "Eventos y reservas",    "valor":  1121467.50 }
+        ],
+        "total": 33231318.35
+      },
+      "gastos": {
+        "nomina":       7772689.16,
+        "proveedores":  7219991.11,
+        "arriendo":     3600000.00,
+        "servicios":    1486332.75,
+        "otros":        1406280.05,
+        "total":       21485293.07
+      },
+      "utilidad_neta": 11746025.28,
+      "margen_pct":    35.35
+    },
+    {
+      "periodo": "2025-02",
+      "ingresos": {
+        "categorias": [
+          { "nombre": "Ventas en restaurante", "valor": 14225824.59 },
+          { "nombre": "Domicilios",            "valor":  7903716.00 },
+          { "nombre": "Eventos y reservas",    "valor":  1111534.98 }
+        ],
+        "total": 23241075.56
+      },
+      "gastos": {
+        "nomina":       5544384.19,
+        "proveedores":  5374284.35,
+        "arriendo":     3600000.00,
+        "servicios":     986901.26,
+        "otros":        1129383.17,
+        "total":       16634952.96
+      },
+      "utilidad_neta": 6606122.60,
+      "margen_pct":   28.42,
+      "_anomalia": {
+        "tipo":         "ingreso_bajo",
+        "magnitud_pct": 39.0,
+        "descripcion":  "Baja demanda prolongada: competencia nueva en el mismo bloque"
+      }
+    },
+    {
+      "periodo": "2025-03",
+      "ingresos": {
+        "categorias": [
+          { "nombre": "Ventas en restaurante", "valor": 25208495.92 },
+          { "nombre": "Domicilios",            "valor": 15401247.63 },
+          { "nombre": "Eventos y reservas",    "valor":  2929742.84 }
+        ],
+        "total": 43539486.40
+      },
+      "gastos": {
+        "nomina":      10120206.42,
+        "proveedores": 10427778.56,
+        "arriendo":     3600000.00,
+        "servicios":    2490880.40,
+        "otros":        1998731.59,
+        "total":       28637596.96
+      },
+      "utilidad_neta": 14901889.44,
+      "margen_pct":    34.23
+    }
+  ]
+}
